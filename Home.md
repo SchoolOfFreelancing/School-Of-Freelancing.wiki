@@ -1,17 +1,7 @@
-Welcome to School Of Freelancing Linux Freelancing Training Platform
+Welcome to School Of Freelancing 
 
-We are on a mission to empower Linux freelancing training around the globe to earn money from home. Careers in Linux freelance start here.
+We are open to enroll new trainee for Linux Freelancing Training. We are happy to enroll newbie Freelancer who wants to work from home. Anyone can join our training after pass our training join requirements. 
 
-How to write a winning bid
+Trainee can work on training five days a week from 2.00PM - 4.00AM and 9.00PM - 12.00AM (GMT +6). 
 
-Your best chance of winning this project is writing a great bid proposal here!
-
-Great bids are ones that:
-
-- Are engaging and well written without spelling or grammatical errors
-- Show a clear understanding of what is required for this specific project - personalize your response!
-- Explain how your skills & experience relate to the project and your approach to working on it
-- Ask questions to clarify any unclear details
-
-Most of all - don't spam or post cut-and-paste bids. You will be penalized or banned if you do so.
-
+We will use AnyDesk, Skype, Trello, WhatsApp during training session. 
