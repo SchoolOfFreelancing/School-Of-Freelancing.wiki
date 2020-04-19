@@ -8,3 +8,5 @@ Great bids are ones that:
 - Ask questions to clarify any unclear details
 
 Most of all - don't spam or post cut-and-paste bids. You will be penalized or banned if you do so.
+
+For more visit: https://www.freelancer.com.bd/articles/freelancer-insights/writing-a-winning-bid
