@@ -1,7 +1,7 @@
 Welcome to School Of Freelancing 
 
-We are open to enroll new trainee for Linux Freelancing Training. We are happy to enroll newbie Freelancer who wants to work from home. Anyone can join our training after pass our training join requirements. 
+We are open to enroll new trainee for Linux Freelancing Training. We are happy to enroll newbie Freelancer who wants to work from home. Anyone can join our training after pass our training joining requirements. 
 
-Trainee can work on training five days a week from 2.00PM - 4.00AM and 9.00PM - 12.00AM (GMT +6). 
+The purpose of this training is for learning and earnings form freelancing using Ubuntu Linux. Linux is powerful so be careful using Linux and use Linux in your own liability. School Of Freelancing will not be liable for any violation of Cyber security and fraudulent activity by any trainee on and after this training.
 
-We will use AnyDesk, Skype, Trello, WhatsApp during training session. 
+We believe if any newbies freelancer invest for freelancing training he or she deserve to earn what was learned from training till newbies freelancer stop the training. Trainee can sit for training five days a week from home. We will use AnyDesk, Skype, Trello, WhatsApp during training session. 
