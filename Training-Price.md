@@ -1,6 +1,6 @@
 For enroll **Linux Freelancing Training** you need to pay in total non-refundable ৳ 21000 (twenty-one thousand including VAT) BDT into two installment for Bangladeshi and single installment payment equivalent ৳ 21000 BDT to USD for foreign participants.
 
-You need to work with us till you earn your first **Linux Freelancing** income with us. Training as a service are listed [Linux Freelancing Training Modules](www.schooloffreelancing.com/Linux/)
+You need to work with us till you earn your first **Linux Freelancing** income with us. Training as a service are listed [Linux Freelancing Training Modules](www.schooloffreelancing.com/Linux/).
 
 
 **Training Price For Bangladeshi Citizen**
