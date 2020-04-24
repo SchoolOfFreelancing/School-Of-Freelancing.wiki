@@ -5,11 +5,11 @@ You need to work with us till you earn your first **Linux Freelancing** income w
 
 **Training Price For Bangladeshi Citizen**
 
-- You need to deposit non-refundable 1st installment 10000 Taka to our School Of Freelancing Dutch Bangla Bank account and email us bank deposit slip scan copy including any of your photo ID scan copy.
+- You need to deposit non-refundable 1st installment 10000 Taka to our any payment methods and send [Email](office@schooloffreelancing.com) proof of payment. 
 
-- Within one month after join this training you need to deposit non-refundable 2nd installment 10000 Taka to our School Of Freelancing Dutch Bangla Bank account plus deposit non-refundable 1000 Taka as VAT to sonali bank using treasury challan form and email us your bank deposit slip scan copy, VAT deposited challan form scan copy and your scan SWIFT listed bank issued account ownership certificate which will shows your same photo ID address clearly.
+- Within one month after join this training you need to deposit non-refundable 2nd installment 10000 Taka to our any payment methods plus deposit non-refundable 1000 Taka as VAT to sonali bank using treasury [Challan Form](https://www.sonalibank.com.bd/PDF_file/chalan.pdf) and send [Email](office@schooloffreelancing.com) proof of payments and your scan SWIFT listed bank issued account ownership certificate which will shows your same photo ID address clearly.
 
-Failure of any installment payment on time will PAUSE the training till you process installment payment. If trainee fail to pay installment payment within one month from last payment and broke trust and commitment readmission will be applicable to start training again. 
+Failure of installment payment on time will PAUSE pause the training till you process installment payment. If trainee fail to pay installment payment within 45 days from 1st installment payment trainee will broke trust and commitment with us readmission will be applicable to start the training from scratch. 
 
 **Training Price For Foreign Citizen**
 
