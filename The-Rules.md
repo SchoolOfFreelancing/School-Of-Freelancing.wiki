@@ -1,0 +1,55 @@
+This training rules implemented for better training environment for trainee and for mentor. This rules may update or change on time fashion. 
+
+• You need to provide all accurate information during enroll this training.
+
+• You need to have your own PC, dedicated high speed wired internet, Photo ID. 
+
+• You need to attend 5 (five) days a week (excluding Friday & Saturday) regular training session on time with patience and full attention.
+
+• To avoid time conflict you need to schedule a time to sit for training with your mentor skype. 
+
+• You need to complete this 90 business days training within 6 (six) month from the date you start this training.
+
+• All training will conduct one-to-one skype or telegram chat and WhatsApp voice call.
+
+• When a training session is done trainee need to attached Gist, YouTube and screenshot into Trello comment section as a proof of work also for review by mentor. 
+
+• For any reason during training you can pause training for total 2 (two) weeks and restart training once again. If you absent training for 1 (one) month you will be temporary disqualify from our training and you can start training again from scratch after pay 25% of training fees as readmission. If you absent training for 6 (six) month from the date you enrolled you will permanent disqualify from training and you can start training again from scratch after pay 50% payment for training fees as readmission within one year from the date your enrolled. Your mentor will inform you to rejoin when their will be available vacancy.
+
+• For start or cancel any days training session you need to reconfirm your mentor 2 (two) hours before session.
+
+• You need to initiate instant communication with your mentor and your clients/buyers during training and project work.
+
+• You need to appear online 24 hours when you will apply jobs in different marketplaces.
+
+• If any problem (technical & natural) happens during training which makes barriers for training, mentor can suspend your session without waiting for fixed it.
+
+• Your mentor can suspend your session if you make 30 minutes late of your schedule time. In this case mentor will move to others available trainee which is on queue for start training.
+
+• Your communication behavior must be appropriate and you are not able to use any bad language to your mentor/client/buyers during training and project development. 
+
+• If you are not clear any topics of training which makes you confuse you can ask your mentor gently.  School Of Freelancing have the right to change any training time and training module topics any time. This change will be notified trainee instanly. 
+
+• You are not able to discuses any topics those are not subjects in our training and you need to apply those projects which are related with our training skills that you level up with us.
+
+• You can use our reference during job apply and we can use you reference as current trainee with us.
+
+• You need to specify Friday closed in your Freelancing marketplace profile but if any buyer/client contact with you for complete a project in Friday and if you need advice from your mentor for that project you can contact with your mentor any time if mentor is not sleeping.
+   
+• During training session trainee not able to attend others phone call except mentor call. If any trainee keep his/her mentor waiting for attend others voice call and if it is prove by mentor the session will cancel without any notification from mentor end for wasting mentor times. In this case mentor will move to others available trainee which is on queue for start training.
+
+• You are not able to ask your mentor to complete your Freelancing project on be half of you but you can request advice from your mentor.
+
+• After successfully complete this training with 1st Freelancing income a trainee need to leave review to our business activity and marked the training as complete at Trello.
+
+• After training complete if any trainee need long time advice support 10000 Taka as membership fees will applicable once a year and all communication will be done using skype and others communication methods. 
+
+• If any OS or application update or bug effect your session or  you are not able to complete the session till software vendor solve the problem on that time your mentor can change your session topics instantly.
+
+• You will only use Trello for training tasks submission related purpose for review but not for others purpose.
+
+• Guaranteed freelancing earning offer is valid for those trainee who will not make absent to any business days training session and completed Day 1 to Day 80 without session interrupt. Mentor may reschedule training session after discuses with trainee If mentor fails to attend any training session for any reason.
+
+• Trainee who will completely detached from training for one year will not eligible to join any kind of School Of Freelancing training in future. Also removed from Trello and Launchpad but not removed from GitHub.
+
+
