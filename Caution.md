@@ -1,0 +1,1 @@
+Always use our Email for all types of information and for deposit payment proof.
