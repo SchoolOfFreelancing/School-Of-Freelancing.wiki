@@ -50,6 +50,6 @@ This training rules implemented for better training environment for trainee and 
 
 • Guaranteed freelancing earning offer is valid for those trainee who will not make absent to any business days training session and completed Day 1 to Day 80 without session interrupt. Mentor may reschedule training session after discuses with trainee If mentor fails to attend any training session for any reason.
 
-• Trainee who will completely detached from training for one year will not eligible to join any kind of School Of Freelancing training in future. Also removed from Trello and Launchpad but not removed from GitHub.
+• Trainee who will completely detached from training for two years will not eligible to join any kind of School Of Freelancing training in future. Also removed from Trello and Launchpad but not removed from GitHub.
 
 
