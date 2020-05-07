@@ -1,4 +1,4 @@
-Welcome to School Of Freelancing 
+Welcome to our Wiki page.
 
 We are open to enroll new trainee for Linux Freelancing Training. We are happy to enroll newbie Freelancer who wants to work from home. Anyone can join our training after pass our training joining requirements. 
 
