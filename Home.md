@@ -6,5 +6,10 @@
 **For instant connect mentor** 
 - WhatsApp: +8801748973769
 
+**Use Email**
+- office@schooloffreelancing.com
+- schooloffreelancing@gmail.com
+
+
 
 
