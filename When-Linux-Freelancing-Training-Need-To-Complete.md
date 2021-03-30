@@ -1,0 +1,1 @@
+Linux freelancing training need to complete within 6 month from the time any new trainee enrol training after make payment.
