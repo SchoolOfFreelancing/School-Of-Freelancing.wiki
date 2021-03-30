@@ -1,0 +1,1 @@
+If you fail to complete Linux freelancing training on time and if you pass 3+due date is over on [Visit Trello](https://trello.com/b/RFo7GNdY/school-of-freelancing) 
