@@ -1,3 +1,3 @@
-If you fail to complete Linux freelancing training on time and if your DUE DATE is over on [Trello](https://trello.com/b/RFo7GNdY/school-of-freelancing) you will be disqualify. 
+If you fail to complete Linux freelancing training on time and if your DUE DATE is over on [Trello](https://trello.com/b/RFo7GNdY/school-of-freelancing) you will be disqualify from [Trello](https://trello.com/b/RFo7GNdY/school-of-freelancing). 
 
 We recommend trainee to focus on learning rather than earning till trainee completed session 85. Earning request from any trainee will be fulfill at session 86. Session-1 to 6 related with account setup for Linux freelancing. Session-7 to 90 are Ubuntu Linux based hands-on training   
