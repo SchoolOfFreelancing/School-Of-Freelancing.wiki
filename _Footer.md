@@ -1,1 +1,1 @@
-## Session 1 ## Session 2 ## Session 3 ## Session 4 ## Session 5 ## Session 6
+[Session 1](https://docs.google.com/document/d/17XTxh_9XgJ4--37dLbIe8ZNkr416ThnypsMwPjbb_nU/edit?usp=sharing) 
