@@ -9,28 +9,27 @@ This training rules implemented for better training environment for trainee and 
 
 • You need to attend 5 (five) days a week (excluding Friday & Saturday) regular training session on time with patience,  full attention, and sit properly
 
-• To avoid time conflict you need to schedule a time to sit for training with your mentor skype. 
+• To avoid time conflict you need to schedule a time to sit for training with your mentor. 
 
 • You need to complete this 90 business days sessions within 6 (six) month from the date you start this training.
 
-• All training will conduct one-to-one skype or telegram chat and WhatsApp voice call.
+• All training will conduct one-to-one telegram chat, WhatsApp voice call and AnyDesk for remote control.
 
 • When a training session is done trainee need to attached Gist, YouTube and screenshot into Trello comment section as a proof of work also for review by mentor. 
 
-• For any reason during training you can pause training for total 2 (two) weeks and restart training once again. If you absent training for 1 (one) month you will be temporary disqualify from our training and you can start training again from scratch after pay 25% of training fees as readmission. If you absent training for 6 (six) month from the date you enrolled you will permanent disqualify from training and you can start training again from scratch after pay 50% payment for training fees as readmission within one year from the date your enrolled. Your mentor will inform you to rejoin when their will be available vacancy.
+• For any reason during training you can pause training for total 2 (two) weeks and restart training once again. If you absent training for 1 (one) month you will be temporary disqualify from our training and you can start training again from scratch after pay 25% of training fees as readmission. 
+
+If you absent training for 6 (six) month from the date you enrolled you will permanent disqualify from training and you can start training again from scratch after pay 50% payment for training fees as readmission within one year from the date your enrolled. Your mentor will inform you to rejoin when their will be available vacancy.
 
 • For start or cancel any days training session you need to reconfirm your mentor 2 (two) hours before session.
 
 • You need to initiate instant communication with your mentor and your clients/buyers during training and project work. 
 
-• Your mentor will responsible all kind of communication and technical advice successfull complete your first Linux freelancing job not any all others jobs. 
+• Your mentor will responsible all kind of communication and technical advice successfully complete your first Linux freelancing job not any all others jobs. 
 
-                              • You are not able to do any pursue with your with your mentor not event with your
-                                  client during training sessions. You are not able to request to do a pursue onbehalf of
-                                you.   
+• You are not able to do any pursue with your with your mentor not event with your client during training sessions. You are not able to request to do a pursue on-behalf of you.   
 
-                             • Our objectives is to help you more sesion complete thus you do more projects after 
-                               successful training complete. For this we will only allow you to earn your first Linux freelancing income to give you real life experiences. If you engaged concentration for earning you may have problem to do any session taks and you many also lost your focus from training. After training complete you can do as much projects till you are not project overload.   
+• Our objectives is to help you more session complete thus you do more projects after successful training complete. For this we will only allow you to earn your first Linux freelancing income to give you real life experiences. If you engaged concentration for earning you may have problem to do any session task and you many also lost your focus from training. After training complete you can do as much projects till you are not project overload.   
 
 You are not able to offer your mentor or school of freelancing to do business with you.
 
@@ -46,7 +45,7 @@ You are not able to request your mentor to do client communication and do your p
 
 • You are not able to try Phishing or Hacking to school of freelancing intellectual property accounts as well as any mentor pc. Doing this we will temporary pause training only send you a notification to your trello bord for your explanations within 72 hours. If your explanations prove your innocency you will continue training but failing prove your innocency will be disqualify trainee from training and remove from Trello board and GitHub under school of freelancing.
 
-• If you are not clear any topics of training which makes you confuse you can ask your mentor gently.  School Of Freelancing have the right to change any training time and training module topics any time. This change will be notified trainee instanly. 
+• If you are not clear any topics of training which makes you confuse you can ask your mentor gently.  School Of Freelancing have the right to change any training time and training module topics any time. This change will be notified trainee instantly. 
 
 • You are not able to discuses any topics those are not subjects in our training and you need to apply those projects which are related with our training skills that you level up with us.
 
