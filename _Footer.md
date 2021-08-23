@@ -1,4 +1,4 @@
-## The Rules
+## Ground Rules
 
 This training rules implemented for better training environment for trainee and for mentor. This rules will update or change on time fashion. 
 
