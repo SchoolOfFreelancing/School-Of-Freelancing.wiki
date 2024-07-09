@@ -7,6 +7,8 @@ This training rules implemented for better training environment for trainee and 
 
 • You need to have your own PC, dedicated high speed wired internet, Photo ID. 
 
+• You are not able to use VPN during this training.
+
 • You need to attend 5 (five) days a week (excluding Friday & Saturday) regular training session on time with patience,  full attention, and sit properly
 
 • To avoid time conflict you need to schedule a time to sit for training with your mentor. 
