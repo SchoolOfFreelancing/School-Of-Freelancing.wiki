@@ -63,7 +63,7 @@ You are not able to request your mentor to do client communication and do your p
 
 • After successfully complete this training with 1st Freelancing income a trainee need to leave review to our business activity and marked the training as complete at Trello.
 
-• After training complete if any trainee need long time advice support 10000 Taka as membership fees will applicable once a year and all communication will be done using skype and others communication methods. 
+• After training complete if any trainee need long time advice support 300$ as membership fees will applicable once a year and all communication will be done using Telegram and others communication methods. 
 
 • If any OS or application update or bug effect your session or  you are not able to complete the session till software vendor solve the problem on that time your mentor can change your session topics instantly.
 
