@@ -1,8 +1,8 @@
-# # SOF (School Of Freelancing) — Official Wiki
+# SOF (School Of Freelancing) — Official Wiki
 
 Welcome to the official documentation and knowledge base wiki for **SOF (School Of Freelancing)** ([schooloffreelancing.com](https://schooloffreelancing.com)).
 
-## ## Overview
+## Overview
 
 Founded on **May 1, 2015**, by **Karim (Masum)**, SOF provides live 1-on-1 technical freelancing mentorship and fixed-price remote infrastructure engineering across **20+ countries**.
 
@@ -11,7 +11,7 @@ Founded on **May 1, 2015**, by **Karim (Masum)**, SOF provides live 1-on-1 techn
 - **Credential Verification:** [Official Verification Page](https://schooloffreelancing.comlegal/credential-verification)
 - **24/7 Support Desk:** `support@schooloffreelancing.com` · WhatsApp: `+8801748973769`
 
-### ## Wiki Navigation & Core Catalogs
+## Wiki Navigation & Core Catalogs
 
 1. **[Live 1-on-1 Freelancing Training (21 Courses)](https://schooloffreelancing.comfreelancing-training)** — Hands-on tracks covering Linux (`Ubuntu`, `Debian`, `CentOS`), VoIP (`FusionPBX`, `GOautodial`), SMS gateways (`Jasmin`, `Twilio`, `Telnyx`), `Docker`, `GitHub`/`GitLab`, and AI agents (`Claude`, `OpenAI`, `LocalAI`, `OpenClaw`, `Hermes`, `Odysseus`, `ZeroClaw`).
 2. **[Fixed-Price Client Support (23 Services)](https://schooloffreelancing.comclient-support)** — Production server setup, security hardening, VoIP/SMS switch deployment, containerization, and AI platform orchestration (each service page states its exact fixed price and SLA).
