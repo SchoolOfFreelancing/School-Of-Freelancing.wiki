@@ -1,3 +1,15 @@
-This training rules implemented for better training environment for trainee and for mentor. This rules may update or change on time fashion. 
+# Training Rules
 
-https://docs.google.com/document/d/1UX8gTwFavlUjCqeD4lQ9r6LFY757v0ZbEj7rq3Nlek8/edit?usp=sharing
+The current official training rules are published on the School Of Freelancing website.
+
+[Read the Official Training Rules](https://schooloffreelancing.com/legal/training-rules/)
+
+**Effective date:** December 7, 2026
+
+For attendance, pauses, rescheduling, extensions, restarts, re-enrollment and additional support, contact the school and obtain written confirmation of the applicable arrangement.
+
+Training completion is based on educational requirements, not freelance income.
+
+School Of Freelancing does not guarantee employment, clients, projects, marketplace awards or earnings.
+
+Contact: support@schooloffreelancing.com

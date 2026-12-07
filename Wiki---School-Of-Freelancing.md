@@ -1,17 +1,23 @@
-Welcome to our Wiki page.
+# School Of Freelancing — Official Wiki
 
-We are open to enroll new trainee for Linux Freelancing Training. We are happy to enroll newbie Freelancer who wants to work from home. Anyone can join our training after pass our training joining requirements. 
+Welcome to the official knowledge base of School Of Freelancing.
 
-The purpose of this training is for learning and earnings form freelancing using Ubuntu Linux. Linux is powerful so be careful using Linux and use Linux in your own liability. School Of Freelancing will not be liable for any violation of Cyber security and fraudulent activity by any trainee on and after this training.
+School Of Freelancing provides live, instructor-led technical training and remote technical support.
 
-We believe if any newbies freelancer invest for freelancing training he or she deserve to earn what was learned from training till newbies freelancer stop the training. Trainee can sit for training five days a week from home. We will use AnyDesk, Skype, Trello, WhatsApp during training session. 
+Explore the current information:
 
-**Features Of Our Training**
+- [Wiki Home](Home)
+- [Training Programs](Training-Programs)
+- [Linux Freelancing Training](Linux-Freelancing-Training)
+- [Client Support Services](Client-Support-Services)
+- [Training Rules](Training-Rules)
+- [Refund Policy](Refund-Policy)
+- [Linux Workstation Requirements](Linux-Workstation-Requirements)
 
-- Learn From Home + Freelancing From Home + Earn From Home
-- ONE 2 ONE remote personal hands-on training using Ubuntu Linux
-- Flexible times for join training to complete on time
-- Ensure trainee 1st Linux Freelancing income with us if trainee do not stop training.   
-- Receive suggestions from trainee to improve training session modules   
-- Receive review as feedback for our training activity
+Training is educational. Completion does not depend on earning freelance income, obtaining clients or winning projects. School Of Freelancing does not guarantee employment, clients, projects or earnings.
 
+For current fees, schedules, availability and enrollment information, consult the official website:
+
+https://schooloffreelancing.com/
+
+Contact: support@schooloffreelancing.com

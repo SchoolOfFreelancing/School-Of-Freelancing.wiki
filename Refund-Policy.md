@@ -1,14 +1,14 @@
-Read, understand and realize this information related to join schooloffreelancing.com refund policy🐧 
+# Refund Policy
 
-If you are are not agree with this refund policy do not join our training. Paying us for join any training means you read, understand and realize this training is align, training output is necessary to level up your skills and you are happy to enroll for work as regular trainee to complete training and earn with us before your deadline.
+The current official refund policy is published here:
 
-All sales are final. We offer refunds under one condition. As we provide digital service refund is valid into our training ecosystems to avoid Confusion. Frustration. Anger. Disappointment and Panic. When you make purchases on our site, you are bound by (and must accept) this refund policy. 
+[Read the Official Refund Policy](https://schooloffreelancing.com/legal/refund-policy/)
 
-This is an intellectual property training and you will learn Linux freelancing from a Freelancer mentor who will guide you by pause his regular freelancing work. 
+The official website policy governs refund eligibility, applicable deductions and processing arrangements.
 
-Refund policy will be valid under two conditions:
+The existing processing terms, including the 90-day processing period and applicable processing fee, should be read from the official policy.
 
-1. Refund of the duplicate payment (double click) mistakenly made by the participants during online payment for join any training.
-2. If School Of Freelancing or Mentor failed to start your trainig within 3 busienss days you can asked refund.
+For refund requests and clarification:
 
-Note all refund will be initiated after 90 days and we will deduct refund processing fees.
+Email: support@schooloffreelancing.com
+Website: https://schooloffreelancing.com/

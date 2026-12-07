@@ -1,5 +1,13 @@
-Our hands-on training depends on our ISP, Canonical for Ubuntu, marketplace websites and Government authorized financial services entities.
+# Training Interruptions and Schedule Changes
 
-If any of dependency has any problem our training sessions may interrupt on that case no obligation will be accepted which will effect our trust.
+Training schedules may be affected by technical issues, infrastructure availability, instructor availability or other circumstances.
 
-If any problem (technical & natural) happens during training which makes barriers for training, mentor have rights to suspend any sessions from mentor side also from trainee side without waiting for fixed it.
+If a trainee needs to interrupt or change their training schedule, the trainee should contact School Of Freelancing.
+
+Pauses, rescheduling, extensions, restarts, re-enrollment and additional support arrangements must be discussed and confirmed in writing.
+
+The current official rules are available at:
+
+[Training Rules](https://schooloffreelancing.com/legal/training-rules/)
+
+Contact: support@schooloffreelancing.com
