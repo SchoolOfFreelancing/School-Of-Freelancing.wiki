@@ -6,10 +6,4 @@
 **Instant Messaging WhatsApp: +8801748973769** 
 
 **Use Any Email**
-- office@schooloffreelancing.com
-- schooloffreelancing@gmail.com
-
-
-
-
-
+- [support@schooloffreelancing.com](mailto:support@schooloffreelancing.com)
